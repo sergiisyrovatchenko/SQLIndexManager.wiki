@@ -32,21 +32,27 @@ At the same time, it is possible for each particular case to choose its own oper
 
 ![SQL Index Manager - Indexes](https://habrastorage.org/webt/kp/14/j6/kp14j6r0vccuclvkxn8st-d3ifg.png)
 
-The grid supports the context menu and various options for customization. When you click in the column heading, you can choose the action to display additional information about the indexes or to fine-tune the grid.
+The grid supports the context menu and various options for customization.
+
+![SQL Index Manager - Customization](https://habrastorage.org/webt/92/uq/r9/92uqr9ugnmfkq52yklr4anz3qdw.png)
+
+When you click in the column heading, you can choose the action to display additional information about the indexes or to fine-tune the grid.
+
+![SQL Index Manager - Context menu](https://habrastorage.org/webt/fw/01/ua/fw01uanwtzx0ywitongkirqshwe.png)
 
 When you select the context menu in the data area, it is possible to filter the data in the grid by the current value, copy the value in the cell or change the maintenance operation for the currently visible lines.
+
+![SQL Index Manager - Context menu](https://habrastorage.org/webt/zx/87/za/zx87za-yxjoz_ytj0fphmzgdohs.png)
 
 In addition, the grid displays information about under-used indexes (green flag), duplicates (red flag) or partially overlapping indexes (yellow flag).
 
 When all the required indexes are selected, you can perform real-time maintenance, copy scripts to the clipboard or to a file.
 
-Supports export of results to one of the presented files.
-
-Settings apply only the next time you scan indexes.
+Please note, that settings apply only the next time you scan indexes.
 
 You can stop index scanning or maintenance by clicking the button.
 
-You can view the application activity log here. In addition, all information is duplicated in a file that can be found in the folder with the application running. The log is cleared every time the application starts.
+In addition, You can view the application activity log here. all information is duplicated in a file that can be found in the folder with the application running. The log is cleared every time the application starts.
 
 You can reset the current settings of the main grid with this command or simply delete the file and restart the application.
 
