@@ -18,6 +18,6 @@ When connecting to the server for the first time, a query will be sent to it to 
 
 If the user has sysadmin rights, then extended information about the current state of the databases will be displayed. In the header, this shows information about free space on all available local drives.
 
-Next, it is necessary to note the required databases for scanning, after which the selected databases will be sequentially describered  taking into account the specified settings.
+Next, it is necessary to note the required databases for scanning, after which the selected databases will be sequentially describer taking into account the specified settings.
 
 The describer mechanism is outlined below.
