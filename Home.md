@@ -6,7 +6,8 @@ In order to use SQL Index Manager, it is sufficient to compile the app from the 
 
 It is important to note that the application executable file does not have a digital signature, therefore, it may be necessary to mark it as "trusted" in the antivirus exclude list (encountered this problem when using Norton Internet Security).
 
-When you run the application, the new connection window always opens at the beginning, in which you can specify to which server the connection will be made.
+When you run the application, the new connection window always opens at the beginning, in which you can specify to which server the connection will be made. The list of local SQL Server instances is determined from the settings in the registry. In this case, remote servers have to be specified manually.
 
 ![SQL Index Manager - New Connection](https://habrastorage.org/webt/l3/fz/c2/l3fzc2dxnwtzhagbupeessdipre.png)
 
+Supported versions: Microsoft SQL Server 2019/2017/2016/2014/2012/2008R2 and Azure SQL Database.
