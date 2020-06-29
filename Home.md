@@ -18,7 +18,7 @@ When connecting to the server for the first time, a query will be sent to it to 
 
 If the user has sysadmin rights, then extended information about the current state of the databases will be displayed. In the header, this shows information about free space on all available local drives.
 
-Next, it is necessary to note the required databases for scanning, after which the selected databases will be sequentially describer taking into account the specified settings.
+Next, it is necessary to note the required databases for scanning, after which the selected databases will be sequentially describer taking into account the specified settings. Please note, that settings apply only the next time you scan indexes.
 
 ![SQL Index Manager - Settings](https://habrastorage.org/webt/cg/-q/ya/cg-qyao9faekhlogcddlur3qp_a.png)
 
@@ -32,11 +32,7 @@ At the same time, it is possible for each particular case to choose its own oper
 
 ![SQL Index Manager - Indexes](https://habrastorage.org/webt/kp/14/j6/kp14j6r0vccuclvkxn8st-d3ifg.png)
 
-The grid supports the context menu and various options for customization.
-
-![SQL Index Manager - Customization](https://habrastorage.org/webt/92/uq/r9/92uqr9ugnmfkq52yklr4anz3qdw.png)
-
-When you click in the column heading, you can choose the action to display additional information about the indexes or to fine-tune the grid.
+The grid supports the context menu and various options for customization. When you click in the column heading, you can choose the action to display additional information about the indexes or to fine-tune the grid.
 
 ![SQL Index Manager - Context menu](https://habrastorage.org/webt/fw/01/ua/fw01uanwtzx0ywitongkirqshwe.png)
 
@@ -48,12 +44,8 @@ In addition, the grid displays information about under-used indexes (green flag)
 
 When all the required indexes are selected, you can perform real-time maintenance, copy scripts to the clipboard or to a file.
 
-Please note, that settings apply only the next time you scan indexes.
+You can stop index scanning or maintenance by clicking the Stop button.
 
-You can stop index scanning or maintenance by clicking the button.
-
-In addition, You can view the application activity log here. all information is duplicated in a file that can be found in the folder with the application running. The log is cleared every time the application starts.
-
-You can reset the current settings of the main grid with this command or simply delete the file and restart the application.
+In addition, application activity log is duplicated in a file that can be found in the folder with the application running. The log is cleared every time the application starts. You can reset the current settings of the main grid with this command or simply delete the layout/config file and restart the application.
 
 After the service is completed, a brief statistic is shown how many indexes were processed, how many errors were, how much space was compressed due to the rebuild of the indices.
