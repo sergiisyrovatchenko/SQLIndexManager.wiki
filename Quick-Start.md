@@ -1,7 +1,0 @@
-This application has been designed to efficiently maintain indexes within the current versions of Microsoft SQL Server and Azure SQL Database.
-
-Paid analogues from Devart and RedGate have been taken for the main competitors in the development. At the same time, at the development stage, there was no task of thoughtlessly copying the existing functionality of competitors. The goal was to make a truly convenient software product that could be used by both beginners and experienced users.
-
-In order to use SQL Index Manager, it is sufficient to compile the app from the [source](https://github.com/sergiisyrovatchenko/SQLIndexManager) or download the [latest release version](https://github.com/sergiisyrovatchenko/SQLIndexManager/releases) of the app, unzip the archive and run it. Administrator rights are not required when starting the application.
-
-It is important to note that the application executable file does not have a digital signature, therefore, it may be necessary to mark it as "trusted" in the antivirus exclude list (encountered this problem when using Norton Internet Security).
