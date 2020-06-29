@@ -13,3 +13,13 @@ But the disadvantages of this implementation are that no additional parameters a
 The peculiarity is that the data obtained from sys.dm_db_index_physical_stats is not cached permanently in the buffer pool, so minimizing physical readings when obtaining information about index fragmentation was one of the priority tasks during development.
 
 After several experiments, it turned out to combine the approaches described above and implement the so-called partial describe. First, we form the list of included / excluded list of objects, after that we determine the preliminary size of the indexes in order to filter out too small and too large indexes.
+
+We return to the client only those sections that contain data in order to avoid unnecessary read operations from empty indexes.
+
+Depending on the settings, only those types of indexes are obtained that the user wants to analyze. The current implementation supports work with heaps, cluster and non-cluster B-Tree indexes and columnstores.
+
+In addition, at the initial stage of scanning, various information is obtained on the properties of the index and statistics on its use.
+
+Further, the fragmentation level for small indexes is obtained within the framework of one query, and fragmentation for large indices is deferred after the main query has been executed.
+
+Due to this approach, when generating queries, it was possible to solve the problems with scanning performance that were encountered in competitors' apps.
