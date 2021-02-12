@@ -44,7 +44,7 @@ In addition, the grid displays information about under-used indexes (green flag)
 
 When all the required indexes are selected, you can perform real-time maintenance, copy scripts to the clipboard or to a file.
 
-You can stop index scanning or maintenance by clicking the Stop button.
+You can stop index scanning or maintenance by clicking the Stop button (in left down corner of the main window).
 
 In addition, application activity log is duplicated in a file that can be found in the folder with the application running. The log is cleared every time the application starts. You can reset the current settings of the main grid with this command or simply delete the layout/config file and restart the application.
 
